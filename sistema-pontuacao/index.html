@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Status - Level Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <main class="hud-container">
+        <header class="status-header">
+            <h1 class="nome-heroi">Gurizada de CC</h1>
+            <div class="level-badge">LVL <span id="level-display">1</span></div>
+        </header>
+
+        <section class="xp-section">
+            <div class="xp-info">
+                <span>Experiência (XP)</span>
+                <span id="xp-display">0</span>
+            </div>
+            <div class="xp-bar-bg">
+                <div id="xp-bar-fill" class="xp-bar-fill"></div>
+            </div>
+        </section>
+
+        <footer class="controles">
+            <button id="btn-ganhar" class="btn btn-add">+10 XP</button>
+            <button id="btn-perder" class="btn btn-sub">-5 XP</button>
+        </footer >
+    </main>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
